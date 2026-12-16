@@ -1,10 +1,12 @@
+<a href="https://safdarmd.vercel.app"><img src="./assets/sfd-banner.png" width="100%" alt="SFD Labs: the [SFD] mark over flowing blue and rose lines" /></a>
+
 # Safdar Shukur
 
-**Product Design & Engineering · AI Fluency & Orchestration · CS @ Laurier**
+**Product designer & full-stack developer · CS @ Laurier**
 
-4th-year Computer Science at Wilfrid Laurier (UX Design minor, Leadership option). Freelance experience as a product designer and frontend developer. Available for new projects.
+I design interfaces and then build them, from research to production code. Computer Science at Wilfrid Laurier (UX Design minor, Leadership option), research assistant in AI/ML, and seven years of freelance product design. Open to Summer 2027 internships.
 
-[LinkedIn](https://linkedin.com/in/safdarmd) · [Dribbble](https://dribbble.com/safdarmd) · [Email](mailto:work.safdarmd@gmail.com)
+**[Portfolio → safdarmd.vercel.app](https://safdarmd.vercel.app)** · [LinkedIn](https://linkedin.com/in/safdarmd) · [Dribbble](https://dribbble.com/safdarmd) · [Email](mailto:work.safdarmd@gmail.com)
 
 ---
 
@@ -87,11 +89,9 @@
 
 ---
 
-### Design on Dribbble
+### Case studies
 
-UI, UX research, and case studies 
-
-**[dribbble.com/safdarmd →](https://dribbble.com/safdarmd)**
+Full write-ups live on the site: **[safdarmd.vercel.app/work →](https://safdarmd.vercel.app/work)**. Design shots are on [Dribbble](https://dribbble.com/safdarmd).
 
 ---
 
@@ -116,6 +116,6 @@ UI, UX research, and case studies
 
 ### Connect
 
-Open to freelance product design and frontend work.
+Open to Summer 2027 internships, and to freelance product design and frontend work. Case studies and everything else live on the site.
 
-[LinkedIn](https://linkedin.com/in/safdarmd) · [Dribbble](https://dribbble.com/safdarmd) · [Email](mailto:work.safdarmd@gmail.com)
+**[safdarmd.vercel.app →](https://safdarmd.vercel.app)** · [LinkedIn](https://linkedin.com/in/safdarmd) · [Dribbble](https://dribbble.com/safdarmd) · [Email](mailto:work.safdarmd@gmail.com)
