@@ -89,6 +89,19 @@ I design interfaces and then build them, from research to production code. Compu
 
 ---
 
+### Open source
+
+Bug fixes I have sent to other projects. Star counts and pull request status update on their own.
+
+| Project | What it is | What I fixed | Pull request |
+| --- | --- | --- | --- |
+| **[Elmo](https://github.com/elmohq/elmo)**<br />![Stars](https://img.shields.io/github/stars/elmohq/elmo?style=flat-square&label=stars) | Tracks how AI assistants mention and cite a brand | Web builds and docs-site tests broke when the project folder had a space in its path | [![Pull request 1432 status](https://img.shields.io/github/pulls/detail/state/elmohq/elmo/1432?style=flat-square&label=%231432)](https://github.com/elmohq/elmo/pull/1432) |
+| **[Elmo](https://github.com/elmohq/elmo)**<br />![Stars](https://img.shields.io/github/stars/elmohq/elmo?style=flat-square&label=stars) | Same project | Pasting many prompts at once lost most of the detected languages | [![Pull request 1431 status](https://img.shields.io/github/pulls/detail/state/elmohq/elmo/1431?style=flat-square&label=%231431)](https://github.com/elmohq/elmo/pull/1431) |
+| **[Nuxt UI](https://github.com/nuxt/ui)**<br />![Stars](https://img.shields.io/github/stars/nuxt/ui?style=flat-square&label=stars) | Vue component library | `CheckboxGroup` items rejected number values in types and rendered `bigint` items blank | [![Pull request 7697 status](https://img.shields.io/github/pulls/detail/state/nuxt/ui/7697?style=flat-square&label=%237697)](https://github.com/nuxt/ui/pull/7697) |
+| **[career-ops](https://github.com/career-ops-hq/career-ops)**<br />![Stars](https://img.shields.io/github/stars/career-ops-hq/career-ops?style=flat-square&label=stars) | AI job search agent that runs locally | Opening one dialog over another crashed the page with a stack overflow | [![Pull request 9728 status](https://img.shields.io/github/pulls/detail/state/career-ops-hq/career-ops/9728?style=flat-square&label=%239728)](https://github.com/career-ops-hq/career-ops/pull/9728) |
+
+---
+
 ### Case studies
 
 Full write-ups live on the site: **[safdarmd.vercel.app/work →](https://safdarmd.vercel.app/work)**. Design shots are on [Dribbble](https://dribbble.com/safdarmd).
